@@ -1,0 +1,42 @@
+BEHAVIORAL HEALTH ASSOCIATES — CLINICAL STANDARD OPERATING PROCEDURES
+Document Number: SOP-CLIN-001 | Approved By: Chief Clinical Officer | Revision: 4.2
+
+---
+
+SECTION 1: PATIENT INTAKE STANDARD OPERATING PROCEDURE
+
+All new patient intakes must be scheduled through the central scheduling department. Walk-in intakes may be accepted based on clinician availability but must be documented as same-day urgent intakes in the EHR system within two hours of patient arrival.
+
+Step 1 — Pre-Intake Screening: The intake coordinator conducts a 10–15 minute phone screening to assess presenting concerns, insurance eligibility, safety risk, and level of care needs using the Columbia Suicide Severity Rating Scale (C-SSRS) screener. If the caller is in immediate danger, the coordinator initiates the agency's Crisis Protocol (see Section 3) and does not proceed with standard scheduling.
+
+Step 2 — Intake Appointment: The licensed clinician conducts a full biopsychosocial assessment using the agency's approved assessment tool. This includes presenting problem, psychiatric history, substance use history, trauma history, medical history, social and family history, mental status examination, risk assessment, and diagnostic impressions per DSM-5-TR criteria.
+
+Step 3 — Level of Care Determination: Using ASAM criteria for substance use or LOCUS criteria for mental health, the clinician determines the appropriate level of care: outpatient (OP), intensive outpatient (IOP), partial hospitalization (PHP), or higher levels requiring referral to an inpatient facility. All level of care determinations must be documented in the EHR and signed by a licensed clinician within 24 hours.
+
+Step 4 — Treatment Plan Initiation: An initial treatment plan is created collaboratively with the client within the first session, identifying at minimum two measurable goals, corresponding objectives, and planned interventions. Treatment plans require client signature and co-signature by the supervising clinician if the treating clinician is unlicensed.
+
+---
+
+SECTION 2: MEDICATION ADMINISTRATION PROCEDURE
+
+Behavioral Health Associates operates a psychiatric medication management program under the supervision of a board-certified psychiatrist and licensed psychiatric nurse practitioners (PMHNPs). Medication administration follows these mandatory steps:
+
+Verification Protocol (Five Rights): Before any medication is administered or prescribed, the administering clinician or nurse must verify: (1) Right Patient — confirm identity using two identifiers (full name + date of birth); (2) Right Medication — verify against current medication orders; (3) Right Dose — cross-reference with the prescribing clinician's order; (4) Right Route — confirm route of administration; (5) Right Time — verify scheduled administration time.
+
+Controlled Substance Management: All Schedule II–IV controlled substances must be stored in a double-locked cabinet. Count reconciliation is performed at each shift change by two licensed staff members. Any discrepancy must be immediately reported to the Nurse Manager and documented in the Controlled Substance Discrepancy Log. Prescriptions for controlled substances require e-prescribing through the DEA-certified EHR module.
+
+Adverse Reaction Response: In the event of a suspected adverse medication reaction, immediately discontinue administration, assess vital signs, notify the prescribing clinician and nursing supervisor, document in the EHR, complete an Incident Report within two hours, and initiate emergency services (911) if the client is in medical distress.
+
+---
+
+SECTION 3: CRISIS INTERVENTION PROTOCOL
+
+Crisis intervention is activated when a client presents with active suicidal ideation with plan and intent, homicidal ideation, acute psychotic break with safety implications, or severe self-harm behavior.
+
+Step 1 — Immediate Safety Assessment: Remove dangerous objects from the immediate environment. Do not leave the client alone. Conduct a full C-SSRS assessment. Document all observations in real time.
+
+Step 2 — Mobilize Resources: Notify the on-call clinician or supervisor immediately. If outside business hours, contact the agency's 24-hour crisis line. If the client requires emergency psychiatric evaluation, contact the local mobile crisis team or call 911.
+
+Step 3 — Safety Planning: If the client is stabilized and agrees, complete a collaborative Safety Plan using the Stanley-Brown Safety Planning Intervention model. Document means restriction counseling.
+
+Step 4 — Disposition and Documentation: All crisis events require a Crisis Incident Report completed within four hours of the event by the responding clinician. The client's treatment team must be notified within 24 hours. Document follow-up contact within 24–48 hours of the crisis episode.

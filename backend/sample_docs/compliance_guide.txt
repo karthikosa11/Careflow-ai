@@ -1,0 +1,48 @@
+BEHAVIORAL HEALTH ASSOCIATES — COMPLIANCE AND HIPAA GUIDE
+Document: COMP-001 | Compliance Officer Approved | Annual Review Required
+
+---
+
+SECTION 1: HIPAA BASICS FOR BEHAVIORAL HEALTH STAFF
+
+The Health Insurance Portability and Accountability Act (HIPAA) establishes federal standards for protecting sensitive patient health information (PHI). At Behavioral Health Associates, every employee — clinical and administrative — is required to complete annual HIPAA training and adhere to the following core principles.
+
+Protected Health Information (PHI) includes any individually identifiable health information transmitted or maintained in any form (electronic, paper, verbal). This includes client names, dates of birth, Social Security numbers, addresses, phone numbers, email addresses, medical record numbers, account numbers, biometric identifiers, and any other unique identifying information combined with health data.
+
+The Minimum Necessary Standard requires that staff access, use, and disclose only the minimum amount of PHI necessary to accomplish a given task. A billing specialist does not need access to therapy session notes; a clinician does not need access to financial records beyond their own clients.
+
+Key HIPAA Privacy Rule Requirements: Clients have the right to access their records within 30 days of request. Clients may request amendments to their records. Clients must receive a Notice of Privacy Practices (NPP) at first contact. Disclosures of PHI require a signed HIPAA-compliant Authorization Form except for permitted uses (treatment, payment, operations, and specific legal exceptions such as mandatory reporting).
+
+---
+
+SECTION 2: DATA HANDLING REQUIREMENTS
+
+Electronic PHI (ePHI) must be protected through administrative, physical, and technical safeguards as required by the HIPAA Security Rule.
+
+Workstation Security: All computers must be password protected with automatic screen lock after five minutes of inactivity. Never leave a client record open and unattended. Workstations in clinical areas must be positioned to prevent unauthorized viewing by other clients (screen privacy filters are required in open areas).
+
+Email and Messaging: Client PHI must never be sent via unencrypted personal email or standard SMS text message. All electronic communications containing PHI must use the agency's encrypted email platform (Proofpoint) or the secure messaging module within the EHR. If a client requests information via unencrypted email, obtain written acknowledgment that they understand the risk before complying.
+
+Device Management: All mobile devices used to access ePHI must be enrolled in the agency's Mobile Device Management (MDM) system. Lost or stolen devices must be reported to the IT Security Officer within one hour. The IT team will remotely wipe the device if PHI access was enabled.
+
+Physical Records: Paper records containing PHI must be stored in locked file cabinets when not in use. PHI must never be left on a desk unattended. All paper PHI must be shredded using a cross-cut shredder — do not place in regular recycling or trash. Shredding bins are available on each floor.
+
+---
+
+SECTION 3: BREACH REPORTING PROCEDURE
+
+A breach is any impermissible use or disclosure of PHI that compromises its security or privacy. Suspected breaches must be reported immediately.
+
+Step 1 — Immediate Notification: Report any suspected breach to your supervisor and the Compliance Officer within one hour of discovery. Do not attempt to investigate or remediate on your own.
+
+Step 2 — Incident Documentation: Complete the Security Incident Report form available on the intranet. Include: date and time of discovery, description of the incident, PHI involved (type and approximate number of records), names of individuals who may have accessed or received the PHI, and actions taken so far.
+
+Step 3 — Risk Assessment: The Compliance Officer conducts a four-factor risk assessment: (1) nature and extent of PHI involved, (2) who accessed the PHI and for what purpose, (3) whether PHI was actually acquired or viewed, (4) extent to which risk has been mitigated. If the risk assessment concludes a breach occurred, HIPAA breach notification requirements are triggered.
+
+Step 4 — Notifications: Affected individuals must be notified within 60 days of breach discovery. If the breach affects 500 or more individuals in a state or jurisdiction, the Secretary of HHS and prominent local media must be notified simultaneously. Breaches affecting fewer than 500 individuals are reported to HHS annually.
+
+---
+
+SECTION 4: EMPLOYEE RESPONSIBILITIES
+
+Every employee is personally responsible for protecting client confidentiality. Violations of HIPAA may result in civil penalties ranging from $100 to $50,000 per violation, criminal penalties up to 10 years imprisonment for malicious disclosures, and immediate termination of employment. Employees must complete HIPAA training annually, report suspected violations, never share login credentials, and log out of all systems when leaving a workstation. When in doubt, ask the Compliance Officer before disclosing any PHI.
